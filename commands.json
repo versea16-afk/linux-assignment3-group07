@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ls",
+    "description": "List files and directories",
+    "category": "File Management",
+    "example": "ls -l"
+  },
+  {
+    "name": "cd",
+    "description": "Change directory",
+    "category": "Navigation",
+    "example": "cd /home"
+  },
+  {
+    "name": "mkdir",
+    "description": "Create a new directory",
+    "category": "File Management",
+    "example": "mkdir myfolder"
+  },
+  {
+    "name": "rm",
+    "description": "Remove files or directories",
+    "category": "File Management",
+    "example": "rm file.txt"
+  },
+  {
+    "name": "chmod",
+    "description": "Change file permissions",
+    "category": "Permissions",
+    "example": "chmod 755 script.sh"
+  },
+  {
+    "name": "grep",
+    "description": "Search for patterns in text",
+    "category": "Search Tools",
+    "example": "grep 'error' logfile.txt"
+  },
+  {
+    "name": "pwd",
+    "description": "Print current working directory",
+    "category": "Navigation",
+    "example": "pwd"
+  }
+]
